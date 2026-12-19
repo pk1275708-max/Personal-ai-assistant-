@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10101b">
+  <meta name="description" content="AI Pixel Studio - turn your ideas into images">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+  <title>AI Pixel Studio</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="logo">✦</span> AI PIXEL <em>STUDIO</em></a>
+    <span class="pill">BETA · FREE SETUP</span>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">YOUR IMAGINATION, REIMAGINED</div>
+      <h1>Ideas ko <span>images</span> mein badlo.</h1>
+      <p>Apni soch likho aur AI se ek nayi tasveer banwao.</p>
+    </section>
+
+    <section class="panel">
+      <label for="prompt">Aap kya banana chahte hain?</label>
+      <textarea id="prompt" maxlength="1000" placeholder="Jaise: barf se dhake pahadon ke beech ek chhota wooden cabin, sunrise, cinematic lighting..."></textarea>
+      <div class="row between small"><span>Hindi ya English mein likhein</span><span id="count">0/1000</span></div>
+      <div class="controls">
+        <div class="field">
+          <label for="style">Image style</label>
+          <select id="style">
+            <option value="realistic">Realistic photo</option>
+            <option value="cinematic">Cinematic</option>
+            <option value="3D cartoon">3D cartoon</option>
+            <option value="anime">Anime</option>
+            <option value="digital art">Digital art</option>
+            <option value="watercolor">Watercolor</option>
+          </select>
+        </div>
+        <button id="generate" class="primary">✦ Generate Image</button>
+      </div>
+      <p class="hint">Generation ke liye backend par image AI provider configure hona zaroori hai. API key ko frontend mein kabhi na daalein.</p>
+    </section>
+
+    <section class="result">
+      <div class="section-head"><h2>Your creation</h2><span id="status">Ready when you are</span></div>
+      <div class="canvas" id="canvas">
+        <div class="empty" id="empty"><div class="spark">✧</div><strong>Your image will appear here</strong><span>Prompt likhein aur Generate dabayein.</span></div>
+        <img id="output" alt="AI generated image" hidden>
+      </div>
+      <div class="actions" id="actions" hidden>
+        <a id="download" class="secondary" download="ai-pixel-creation.png">↓ Download image</a>
+        <button id="again" class="secondary">↻ Create another</button>
+      </div>
+      <div id="error" class="error" hidden></div>
+    </section>
+    <footer>AI PIXEL STUDIO <span>Made for creators ✦</span></footer>
+  </main>
+  <script src="/config.js"></script>\n  <script src="/app.js"></script>
+</body>
+</html>

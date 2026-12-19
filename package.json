@@ -1,0 +1,21 @@
+{
+  "name": "ai-pixel-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI image generator web app and Android-ready Capacitor project",
+  "scripts": {
+    "start": "node server/index.js",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "express": "^5.1.0",
+    "@huggingface/inference": "^4.13.7",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

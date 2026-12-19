@@ -1,0 +1,6 @@
+{
+  "appId": "com.aipixelstudio.app",
+  "appName": "AI Pixel Studio",
+  "webDir": "public",
+  "server": { "androidScheme": "https" }
+}
